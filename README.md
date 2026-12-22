@@ -35,6 +35,7 @@ it works out when each line is sung. Results vary by song, so check them before 
 - Windows 10 or later
 - Python 3.12 (64-bit)
 - Recommended: any GPU with 8GB or more of RAM. Without one, it runs on the CPU, much more slowly.
+
 <sup><sub> Note: you can change the model to a lighter model if you have 4GB of vram by launching the setup program with the flag --light</sub></sup>
 - an internet connection for setup and the first-time model downloads
 
