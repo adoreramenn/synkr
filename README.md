@@ -1,6 +1,7 @@
 # synkr
 # DISCLAMER: This is in essence a vibecoded slop lyric syncing application
 Expect bugs and me to not know what the actual fuck I'm talking about if you do report a bug.
+
 <sup><sub>no i dont support ai "art" its just really good at programming bullshit for me</sub></sup>
 
 # Why the fuck did you make this?
