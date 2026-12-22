@@ -58,6 +58,7 @@ on Ubuntu/Debian you need the packages `python3-venv` and `libxcb-cursor0`, so i
 heads up: i haven't actually tested the linux side yet, so good luck!
 ### for the "i use arch btw" guy
 (dont worry, ive got an arch install, this has been tested.)
+
 `sudo pacman -S uv xcb-util-cursor`, then `uv python install 3.12`, then
 `PATH="$(dirname "$(uv python find 3.12)"):$PATH" bash setup.sh`
 ## Known issues
