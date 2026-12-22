@@ -9,6 +9,7 @@ mainly to solve a problem of mine, which was all of my favorite songs not having
 foobar2000, my music player, has a plugin called [OpenLyrics](https://github.com/jacquesh/foo_openlyrics) which allows you to search for lyrics and all that good stuff
 anyways, the databases which openlyrics gets these from dont really have pre-timed lyrics for more niche songs.
 if you had the exact same issue, enjoy this project. 
+
 <sup><sub>claude is fucking great for making useful little programs for stuff like this.</sub></sup>
 
 ## Features
