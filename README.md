@@ -46,7 +46,9 @@ it works out when each line is sung. results vary by song, so check them before 
 
 ## Getting started (Linux CLI)
 run `bash setup.sh` once, then `bash run.sh` whenever you want to use it.
+
 on Ubuntu/Debian you need the packages `python3-venv` and `libxcb-cursor0`, so install those with a package manager of your choice
+
 heads up: i haven't actually tested the linux side yet, so good luck!
 
 ## Known issues
